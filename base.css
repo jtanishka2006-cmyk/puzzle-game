@@ -1,0 +1,85 @@
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background-image: url("https://i.pinimg.com/1200x/4e/64/53/4e6453019ccdd58134122e5dfb51b4a3.jpg");
+  background-size: cover;
+  background-attachment: fixed;
+  color: black;
+}
+p1{
+  font-size: 20px;
+  background-color:rgb(255, 255, 64);
+  padding:10px;
+  border-radius: 10px;
+  font-weight: bold;
+}
+
+/* HEADER */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 40px;
+  background: rgb(0, 0, 0);
+  color: white;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 1.6rem;
+  font-weight: 800;
+}
+
+.logo img {
+  height: 45px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0 12px;
+  font-weight: bold;
+}
+
+nav a:hover,
+nav a.active {
+  text-decoration: underline;
+}
+
+.start-btn {
+  background: rgb(130, 228, 255);
+  color: black;
+  padding: 8px 15px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.start-btn:hover {
+  background: #fffc56;
+}
+
+
+/*training button*/
+.training-btn {
+  background: rgb(255, 157, 0);
+  color: black;
+  padding: 8px 15px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.training-btn:hover {
+  background: #82ff82;
+}
+
+/* FOOTER */
+footer {
+  background: black;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}

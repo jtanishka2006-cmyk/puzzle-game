@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Puzzle Titan | Contact</title>
+    <link rel="stylesheet" href="base.css" />
+    <link rel="stylesheet" href="contact.css" />
+    <link rel="stylesheet" href="contact.js">
+  </head>
+
+  <body>
+    <header>
+      <div class="logo">
+        <img src="image.png" alt="Logo" />
+        Puzzle Titan
+      </div>
+
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="video.html" class="active">Video</a>
+        <a href="instructions.html">Instructions</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+
+      <!-- contact page message -->
+       <audio id="contactAudio" preload="auto">
+    <source src="Contact.mp3" type="audio/mpeg">
+  </audio>
+
+  <script>
+    const audio = document.getElementById("contactAudio");
+
+    function playOnce() {
+      audio.play().catch(err => console.log("Playback blocked:", err));
+      document.removeEventListener("click", playOnce);
+    }
+
+    // First user interaction triggers audio
+    document.addEventListener("click", playOnce);
+  </script>
+
+      <a href="training.html" class="training-btn">Training Mode</a>
+      <a href="game.html" class="start-btn">Start Game</a>
+
+    </header>
+<main class="contact">
+  <p1>Click anywhere to hear the contact message.</p1>      
+
+<section>
+    <h2>Contact Me</h2>
+    <form class="contact-form" id="contact-form">
+      <input type="text" id="name-input" placeholder="Your Name">
+      <input type="email" id="email-input" placeholder="Your Email" required>
+      <textarea rows="4" id="message-input" placeholder="Your Message"></textarea>
+      <button id="submit-btn">Send</button>
+    </form>
+
+    <p2 id="form-message"></p2>
+    <footer>© 2025 Tanishka Jadhav</footer>
+
+    
+  </body>
+</html>

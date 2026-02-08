@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Puzzle Titan</title>
+    <!-- Link to the CSS file for styling -->
+    <link rel="stylesheet" href="new puzzle.css" />
+  </head>
+  <body>
+    <!-- Home Page Link -->
+    <a href="index.html">Home Page</a>
+
+    <!-- game page message -->
+<audio id="main_game" preload="auto">
+    <source src="Boss.mp3" type="audio/mpeg">
+  </audio>
+
+  <script>
+    const audio = document.getElementById("main_game");
+
+    function playOnce() {
+      audio.play().catch(err => console.log("Playback blocked:", err));
+      document.removeEventListener("click", playOnce);
+    }
+
+    // First user interaction triggers audio
+    document.addEventListener("click", playOnce);
+  </script>
+
+<div class="arrow-container">
+  <a href="training.html" class="game-arrow-btn">
+     <img src="left.jpg" alt="arrow" class="arrow-icon">
+  </a>
+</div>
+  <div class="arrow-box">
+    <span class="arrow-text">Click on the arrow to <br/> go to the Training Mode</span>
+  </div>
+</a>
+
+    <!-- Menu -->
+    <div id="menu">
+      <!-- Topic Selector -->
+      <label for="topicSelect">Topics:</label>
+      <select id="topicSelect">
+        <option value="anime">Anime</option>
+        <option value="tv-shows">Tv shows</option>
+        <option value="movies">Movies</option>
+        <option value="games">Games</option>
+        <option value="sports">Sports</option>
+        <option value="space">Space</option>
+        <option value="nature">Nature</option>
+        <option value="animals">Animals</option>
+        <option value="history">History</option>
+        <option value="computer">Computer</option>
+        <option value="cars">Cars</option>
+        <option value="logos">Logos</option>
+      </select>
+
+      <!-- Level Selector -->
+      <label for="levelSelect">Levels:</label>
+      <select id="levelSelect">
+        <option value="3">Easy (3x3)</option>
+        <option value="4">Medium (4x4)</option>
+        <option value="5">Hard (5x5)</option>
+        <option value="6">Extrem (6x6)</option>
+        <option value="7">Impossible (10x10)</option>
+      </select>
+
+      <button id="nextPuzzleBtn">New Puzzle</button>
+      <button id="hintBtn">Show Hint</button>
+    </div>
+    <!-- Restart Button -->
+    <button id="restartBtn">Restart Puzzle</button>
+
+    <!-- 🕒 Timer Section -->
+    <div id="timer-container">
+      <span id="timer-display">00:00</span>
+      <button id="timerBtn">Start Timer</button>
+    </div>
+    <!-- Game area: puzzle + hint -->
+    <div id="game-area">
+      <div id="puzzle-container"></div>
+      <!-- The hint image box on the right -->
+      <div id="hint"></div>
+    </div>
+
+    <!-- Custom Alert/Message Box -->
+    <div id="message-box">
+      <div id="message-content">
+        <h2 id="message-text"></h2>
+        <button
+          onclick="
+            document.getElementById('message-box').style.display = 'none'
+          "
+        >
+          Close
+        </button>
+      </div>
+    </div>
+    <div class="overlay" id="welcomePopup">
+      <div class="popup">
+        <h2>Welcome to the Game!</h2>
+        <p>Choose your topic and level.</p>
+        <button onclick="closePopup()">Start</button>
+      </div>
+    </div>
+
+    <script>
+      function closePopup() {
+        document.getElementById("welcomePopup").style.display = "none";
+      }
+    </script>
+
+    <!-- Link to the JavaScript file for game logic -->
+    <script src="new puzzle.js"></script>
+  </body>
+</html>

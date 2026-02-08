@@ -1,0 +1,22 @@
+.instructions {
+  background: rgba(255, 255, 255, 0.85);
+  margin: 40px;
+  padding: 60px;
+  border-radius: 20px;
+}
+
+.instructions ol {
+  max-width: 1000px;
+  margin: auto;
+  line-height: 2.5;
+}
+
+.audio-bottom {
+      position: fixed;
+      bottom: 0;
+      right: 0;
+      width: 30%;
+      background: #c6f4ff;
+      padding: 8px;
+
+    }

@@ -1,0 +1,85 @@
+/* Reset */
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+}
+
+#transcript {
+  margin-top: 15px;
+  background: #f2f2f2;
+  padding: 12px;
+  border-radius: 8px;
+  max-height: 300px;
+  overflow-y: auto;
+}
+
+.cue {
+  padding: 6px;
+  margin-bottom: 4px;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.cue:hover {
+  background: #ddd;
+}
+
+.cue.active {
+  background: #ffe066;
+  font-weight: bold;
+}
+
+
+/* MAIN CONTAINER */
+.half-screen {
+  display: flex;
+  height: 100vh;
+}
+
+/* VIDEO SIDE */
+.video-container {
+  width: 80%;
+  background: black;
+}
+
+.video-container video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* CONTENT SIDE */
+.content {
+  width: 50%;
+  padding: 60px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  background: #f9f9f9;
+}
+
+.content h1 {
+  font-size: 2.5rem;
+}
+
+.content p {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  margin: 20px 0;
+}
+
+/* BUTTON */
+.start-btn {
+  display: inline-block;
+  width: fit-content;
+  padding: 10px 24px;
+  background: #32eb76;
+  color: black;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 8px;
+}
+
+.start-btn:hover {
+  background: #15803d;
+}
